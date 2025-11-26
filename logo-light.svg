@@ -1,0 +1,5 @@
+<svg width="160" height="32" viewBox="0 0 160 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="32" height="32" rx="8" fill="#00B2A9"/>
+  <path d="M9 22V10h4l3 5.6L19 10h4v12h-4v-6l-3 5h-0.1L13 16v6H9z" fill="white"/>
+  <text x="44" y="22" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#0F1117">moneytoring</text>
+</svg>
